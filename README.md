@@ -1,36 +1,43 @@
-# 👋 Hey there, I'm Ujjwal Sood,
+# FS - Educational File System (CSE 3320)
 
-I'm a [your role, e.g., software developer, full-stack engineer, data scientist] who loves building things with code. I'm passionate about clean architecture, open source, and always learning something new.
+This is a small file system implemented in Go for CSE 3320 (Operating Systems).
+It stores data in a single file (disk image) composed of fixed 256-byte blocks.
 
-## 🚀 Tech Stack
+It implements a flat directory with a File Name Table (FNT), a Directory and Attribute/Block Pointer Table (DABPT), and a Block Pointer Table (BPT) with CP/M-like extents (7 direct block pointers + 1 chain pointer).
 
-**Languages & Frameworks:**
+## Build
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+```bash
+go build ./cmd/fs
+```
 
-**Tools & Platforms:**
+## Usage
 
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+You can chain multiple commands in one invocation to keep in-memory state:
 
-## 📊 GitHub Stats
+```bash
+./fs createfs 4096 formatfs 256 512 savefs disk01
+./fs openfs disk01 put /etc/hostname list savefs disk01
+./fs openfs disk01 get hostname ./host_copy
+```
 
-<div align="center">
+Commands:
+- createfs <#blocks>
+- formatfs <#filenames> <#DABPTentries>
+- savefs <file>
+- openfs <file>
+- list
+- put <host_path>
+- get <fs_name> [host_out]
+- rename <old> <new>
+- remove <name>
+- link <existing> <newname>
+- unlink <name>
+- user <name>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=soodujjwal&show_icons=false&hide=stars,prs,issues,contribs&count_private=true&include_all_commits=true&hide_title=true&hide_rank=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=soodujjwal&layout=compact&theme=github_dark&hide_title=true)
-
-</div>
-
-## 📫 Let's connect
-- [LinkedIn](https://www.linkedin.com/in/ujjwal-sood-4b608022b/)
----
-
-> "Code is like humor. When you have to explain it, it’s bad." – Cory House
+Notes:
+- Block size is fixed at 256 bytes.
+- FNT and DABPT entry sizes are 64 bytes each.
+- BPT entries contain 7 data block pointers; the 8th chains to another BPT entry.
+- Free space is tracked via a bitmap over the entire disk; metadata regions are pre-marked used.
+- User command sets the owner for subsequently stored files.

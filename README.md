@@ -1,6 +1,6 @@
 # 👋 Hey there, I'm Ujjwal Sood,
 
-I'm a [your role, e.g., software developer, full-stack engineer, data scientist] who loves building things with code. I'm passionate about clean architecture, open source, and always learning something new.
+I'm a Computer Science student who loves building things with code. I'm passionate about clean architecture, open source, and always learning something new.
 
 ## 🚀 Tech Stack
 

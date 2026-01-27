@@ -32,8 +32,8 @@ I'm a **Computer Science student** who loves building things with code. I'm pass
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=UjjwalSood&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=UjjwalSood&layout=compact&theme=tokyonight&hide=html" />
+  <img height="180em" src="soodujjwal-uaz8-o7bnmyr7z-ujjwal-soods-projects.vercel.app/api?username=UjjwalSood&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+  <img height="180em" src=soodujjwal-uaz8-o7bnmyr7z-ujjwal-soods-projects.vercel.app/api/top-langs/?username=UjjwalSood&layout=compact&theme=tokyonight&hide=html" />
 </div>
 
 > [!TIP]

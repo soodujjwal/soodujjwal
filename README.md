@@ -41,9 +41,6 @@ I'm a **Computer Science student** who loves building things with code. I'm pass
 
 ---
 
-### ⌨️ Recent Activity
-*Currently fetching latest contributions...*
----
 
 ### 🤝 Connect with me
 <p align="left">

@@ -38,6 +38,9 @@ I'm a **Computer Science student** who loves building things with code. I'm pass
 
 ---
 
+### ⌨️ Recent Activity
+---
+
 ### 🤝 Connect with me
 <p align="left">
 <a href="https://www.linkedin.com/in/ujjwal-sood-4b608022b/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>

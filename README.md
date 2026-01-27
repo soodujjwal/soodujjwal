@@ -1,34 +1,57 @@
-# 👋 Hey there, I'm Ujjwal Sood,
+# 👋 Hey there, I'm Ujjwal Sood
 
-I'm a Computer Science student who loves building things with code. I'm passionate about clean architecture, open source, and always learning something new.
+I'm a **Computer Science student** who loves building things with code. I'm passionate about clean architecture, open source, and always learning something new.
 
-## 🚀 Tech Stack
-
-**Languages & Frameworks:**
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-
-**Tools & Platforms:**
-
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=soodujjwal&show_icons=false&hide=stars,prs,issues,contribs&count_private=true&include_all_commits=true&hide_title=true&hide_rank=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=soodujjwal&layout=compact&theme=github_dark&hide_title=true)
-
-</div>
-
-## 📫 Let's connect
-- [LinkedIn](https://www.linkedin.com/in/ujjwal-sood-4b608022b/)
 ---
 
-> "Code is like humor. When you have to explain it, it’s bad." – Cory House
+### 👤 About Me
+
+| 🛠 **Current Focus** | 🎯 **2026 Goals** | 💬 **Ask Me About** |
+| :--- | :--- | :--- |
+| Deep diving into **System Design** | Contributing to **Major OS** projects | **React, Python, or Clean Architecture** |
+| Mastering **Cloud Infrastructure** | Building a full-stack SaaS | **Node.js & TypeScript** |
+
+---
+
+### 🚀 Tech Stack
+
+**Languages & Frameworks:**
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+
+**Tools & Platforms:**
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=UjjwalSood&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=UjjwalSood&layout=compact&theme=tokyonight&hide=html" />
+</div>
+
+> [!TIP]
+> If the stats above show an error, it's due to GitHub API rate limits. To fix it permanently, deploy your own instance of `github-readme-stats` on Vercel.
+
+---
+
+### ⌨️ Recent Activity
+*Currently fetching latest contributions...*
+---
+
+### 🤝 Connect with me
+<p align="left">
+<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+---
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=UjjwalSood&label=Profile%20views&color=0e75b6&style=flat" alt="UjjwalSood" />
+</p>

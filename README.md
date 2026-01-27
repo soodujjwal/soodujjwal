@@ -32,15 +32,11 @@ I'm a **Computer Science student** who loves building things with code. I'm pass
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="soodujjwal-uaz8-o7bnmyr7z-ujjwal-soods-projects.vercel.app/api?username=UjjwalSood&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="180em" src=soodujjwal-uaz8-o7bnmyr7z-ujjwal-soods-projects.vercel.app/api/top-langs/?username=UjjwalSood&layout=compact&theme=tokyonight&hide=html" />
+  <img height="180em" src="https://soodujjwal.vercel.app/api?username=UjjwalSood&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+  <img height="180em" src="https://soodujjwal.vercel.app/api/top-langs/?username=UjjwalSood&layout=compact&theme=tokyonight&hide=html" />
 </div>
 
-> [!TIP]
-> If the stats above show an error, it's due to GitHub API rate limits. To fix it permanently, deploy your own instance of `github-readme-stats` on Vercel.
-
 ---
-
 
 ### 🤝 Connect with me
 <p align="left">

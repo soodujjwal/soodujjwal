@@ -1,9 +1,7 @@
 <h1 align="center">Hi 👋, I'm Ujjwal Sood</h1>
 <h3 align="center">I'm a Computer Science student who loves building things with code. I'm passionate about clean architecture, open source, and always learning something new.</h3>
 
-- 🔭 I’m currently working on [blood test analyzer](https://github.com/soodujjwal/Blood_test_analyser)
-
-- 🌱 I’m currently learning **rust and react**
+- 🔭 I’m currently working with UTA as an Intern
 
 - 👯 I’m looking to collaborate on **hand control gesture**
 
